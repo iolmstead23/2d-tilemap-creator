@@ -1,0 +1,4 @@
+images/input/barrels_E.png
+images/input/barrels_W.png
+images/input/barrels_N.png
+images/input/barrels_S.png
