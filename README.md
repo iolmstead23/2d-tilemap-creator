@@ -192,26 +192,6 @@ The script handles various error conditions:
 - **Invalid Images**: Skips corrupted or unreadable images
 - **Missing OpenCV**: Falls back to basic mode if OpenCV unavailable
 
-## Sample Test Files
-
-The repository includes sample files for testing:
-
-- `tiles_list.txt`: List of valid tiles
-- `transparent_tiles_list.txt`: List of tiles with transparency
-- `dirty_sprites_list.txt`: List of sprites with noise and shadows
-- `sample_tiles/`: Directory with regular tile images
-- `sample_tiles_transparent/`: Directory with transparent tiles
-- `sample_sprites_noisy/`: Directory with noisy sprites for testing
-
-To test background removal:
-```bash
-# Test with noisy sprites
-python tilemap_creator.py dirty_sprites_list.txt cleaned.png --remove-background
-
-# Compare with original
-python tilemap_creator.py dirty_sprites_list.txt original.png
-```
-
 ## Image Mode Support
 
 The script handles various image modes:
